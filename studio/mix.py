@@ -100,6 +100,11 @@ def dialogue(mix,ed):
             x=np.float32(np.tanh(x*2.2))
         elif role in ['guest','saf']:
             x=shape(x,78)
+            # Let the picture hold through the pause without catching the next syllable.
+            exit_audio={'meme':4.06,'carrick':12.50}.get(k)
+            if exit_audio:
+                env(x[:samples(exit_audio)],0,.072)
+                x[samples(exit_audio):]=0
         elif role in ['vo','news']:
             x=shape(x,68)
         x=env(x,.006 if role=='guest' else .019,.026 if role=='guest' else .043)
