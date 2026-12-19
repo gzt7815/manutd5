@@ -1,0 +1,602 @@
+{
+  "archive/alex.jpg": {
+    "name": "Alex Ferguson 2011.jpg",
+    "author": "Andrea Sartorati",
+    "page": "https://commons.wikimedia.org/wiki/File:Alex_Ferguson_2011.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Alex_Ferguson_2011.jpg",
+    "bytes": 132855,
+    "sha256": "1e582f65608496ec9e8981024f9faef61767f2214e092afa191bc9b36dc31889"
+  },
+  "archive/ars21.jpg": {
+    "name": "Manchester United v Arsenal, 2 December 2021 (03).jpg",
+    "author": "Ardfern",
+    "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Arsenal,_2_December_2021_%2803%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Manchester_United_v_Arsenal%2C_2_December_2021_%2803%29.jpg",
+    "bytes": 2974208,
+    "sha256": "cc8af3e954d75bc74cac55340c386c75da47377fc4e527de003156bb5251e9c2"
+  },
+  "archive/assistant.jpg": {
+    "name": "Ferguson and Queiroz.jpg",
+    "author": "Gordon Flood",
+    "page": "https://commons.wikimedia.org/wiki/File:Ferguson_and_Queiroz.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ferguson_and_Queiroz.jpg",
+    "bytes": 42837,
+    "sha256": "dc202aefb6788816c3e290031b662315f9276bf4ada5e0343edaf6994b2f6190"
+  },
+  "archive/bench.jpg": {
+    "name": "Old Trafford Technical Area Alex Ferguson Sam Allardyce.jpg",
+    "author": "Abhijit Tembhekar from Mumbai, INDIA",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Trafford_Technical_Area_Alex_Ferguson_Sam_Allardyce.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Old_Trafford_Technical_Area_Alex_Ferguson_Sam_Allardyce.jpg",
+    "bytes": 4113065,
+    "sha256": "4e10601e7b5b6b860da54e06864f49c9ab8264b4a3f1132040399f5784f9df37"
+  },
+  "archive/bobby.jpg": {
+    "name": "Bobby Charlton (1966).jpg",
+    "author": "Ron Kroon / Anefo",
+    "page": "https://commons.wikimedia.org/wiki/File:Bobby_Charlton_%281966%29.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Bobby_Charlton_%281966%29.jpg",
+    "bytes": 2528400,
+    "sha256": "37c7e592bb30cb829b71079663d7e57f5ca64cd5f4772a6ea313dd9abb6ab203"
+  },
+  "archive/bridge.jpg": {
+    "name": "The Matthew Harding Stand at Stamford Bridge - geograph.org.uk - 5661318.jpg",
+    "author": "Steve Daniels",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Matthew_Harding_Stand_at_Stamford_Bridge_-_geograph.org.uk_-_5661318.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/The_Matthew_Harding_Stand_at_Stamford_Bridge_-_geograph.org.uk_-_5661318.jpg",
+    "bytes": 408882,
+    "sha256": "11c329fae3decfc772f196c579ac2477857ae0872963d9059ae4a150c785283e"
+  },
+  "archive/bryan.png": {
+    "name": "Bryan Mbeumo 00-02-31.18.png",
+    "author": "AFC Bournemouth",
+    "page": "https://commons.wikimedia.org/wiki/File:Bryan_Mbeumo_00-02-31.18.png",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Bryan_Mbeumo_00-02-31.18.png",
+    "bytes": 865228,
+    "sha256": "37c258124cc81b730027cf55b7fa1769a47a7dfc1e343af9f141892ec804be9f"
+  },
+  "archive/busby.jpg": {
+    "name": "Matt Busby statue Old Trafford.jpg",
+    "author": "Bernt Rostad",
+    "page": "https://commons.wikimedia.org/wiki/File:Matt_Busby_statue_Old_Trafford.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Matt_Busby_statue_Old_Trafford.jpg",
+    "bytes": 327751,
+    "sha256": "0e253416dc234ee849e7af5bde568e7edb97c6436fbcaccca25c1a807ba8b0c4"
+  },
+  "archive/carrick.jpg": {
+    "name": "Michael Carrick 12042025 (1).jpg",
+    "author": "Timmy96",
+    "page": "https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_%281%29.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Michael_Carrick_12042025_%281%29.jpg",
+    "bytes": 978829,
+    "sha256": "499fecabb7331b8b205ef0b5ca0a72753fde511d4dd2dca20a892fa78de04f71"
+  },
+  "archive/chelsea.jpg": {
+    "name": "Stamford Bridge, Chelsea Football Club (44879252174).jpg",
+    "author": "theodoritsis",
+    "page": "https://commons.wikimedia.org/wiki/File:Stamford_Bridge,_Chelsea_Football_Club_%2844879252174%29.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Stamford_Bridge%2C_Chelsea_Football_Club_%2844879252174%29.jpg",
+    "bytes": 2148938,
+    "sha256": "62cc89ad42e716369ea2da9791806e6ac8cfe2cda8ca950eec158e78dc37f743"
+  },
+  "archive/cl99.jpg": {
+    "name": "1999 UEFA Champions League celebration.jpg",
+    "author": "Seán Murray",
+    "page": "https://commons.wikimedia.org/wiki/File:1999_UEFA_Champions_League_celebration.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/1999_UEFA_Champions_League_celebration.jpg",
+    "bytes": 2098065,
+    "sha256": "09ad6f13fabfc8da1cfd086a5af6ba5b131c3dd117563e9b4ded7c8dd001fd33"
+  },
+  "archive/clock2.jpg": {
+    "name": "Munich clock.JPG",
+    "author": "Aloba · Øyvind Vik",
+    "page": "https://commons.wikimedia.org/wiki/File:Munich_clock.JPG",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Munich_clock.JPG#Licensing",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Munich_clock.JPG",
+    "bytes": 987776,
+    "sha256": "8dd93b246c6218f30272832eb33e96fcda49249fd4ab48c488c0bb3e1418e85e"
+  },
+  "archive/crowd14.jpg": {
+    "name": "Old Trafford crowds (13313930145).jpg",
+    "author": "Mark Hillary from Serra Negra, São Paulo, Brazil",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Trafford_crowds_%2813313930145%29.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Old_Trafford_crowds_%2813313930145%29.jpg",
+    "bytes": 3155914,
+    "sha256": "4e6fa92d9e4736126278199caeedd8a8f483ac94ea646d57b1fccacd1df10d7d"
+  },
+  "archive/door.jpg": {
+    "name": "Garderobeinngang (old trafford) 1992.JPG",
+    "author": "Øyvind Vik",
+    "page": "https://commons.wikimedia.org/wiki/File:Garderobeinngang_%28old_trafford%29_1992.JPG",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Garderobeinngang_%28old_trafford%29_1992.JPG#Licensing",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Garderobeinngang_%28old_trafford%29_1992.JPG",
+    "bytes": 62355,
+    "sha256": "2e80205e000231ae35c61b77d28a5c5fe4a12995b89c126ab59ff7d9bf71adcd"
+  },
+  "archive/dugout.jpg": {
+    "name": "Old Trafford Dugout.jpg",
+    "author": "Sarah Armitt from Northern, NJ, United States",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Trafford_Dugout.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Old_Trafford_Dugout.jpg",
+    "bytes": 886601,
+    "sha256": "dab16d48fc20d540a3ddc27b7bbad7c777383c646f0000c58fc7b66b01cd471a"
+  },
+  "archive/el17.jpg": {
+    "name": "2017 UEFA Europa League Final first half.jpg",
+    "author": "HonorTheKing",
+    "page": "https://commons.wikimedia.org/wiki/File:2017_UEFA_Europa_League_Final_first_half.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/2017_UEFA_Europa_League_Final_first_half.jpg",
+    "bytes": 2742883,
+    "sha256": "ca567e208a21a35e50092bc72d19f4bf070733c0b4f17072d0227275bbff9641"
+  },
+  "archive/emirates.jpg": {
+    "name": "Emirates Stadium east side at dusk.jpg",
+    "author": "Ed g2s",
+    "page": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_east_side_at_dusk.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Emirates_Stadium_east_side_at_dusk.jpg",
+    "bytes": 5851777,
+    "sha256": "8803d0a6caf5af9905ce593bb4ddb39223ea43e607e892f8fb5c7e482d54aad6"
+  },
+  "archive/empty.jpg": {
+    "name": "Sir Alex Ferguson Stand and Stretford End, Old Trafford - geograph.org.uk - 5866472.jpg",
+    "author": "G Laird",
+    "page": "https://commons.wikimedia.org/wiki/File:Sir_Alex_Ferguson_Stand_and_Stretford_End,_Old_Trafford_-_geograph.org.uk_-_5866472.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Sir_Alex_Ferguson_Stand_and_Stretford_End%2C_Old_Trafford_-_geograph.org.uk_-_5866472.jpg",
+    "bytes": 60417,
+    "sha256": "87ef48490c3a97a5390fcd731155300a24bbfef6b6e4c32bb6e58aa4cec34a76"
+  },
+  "archive/end.jpg": {
+    "name": "Old Trafford, view from Stretford End 4.jpg",
+    "author": "Joris van Rooden",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_4.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Old_Trafford%2C_view_from_Stretford_End_4.jpg",
+    "bytes": 3263173,
+    "sha256": "0ed810ac915aec7fbbe0d0b4129596ef088f3f91e3da38643d86ce7a525b7420"
+  },
+  "archive/erik.jpg": {
+    "name": "Manchester United v Brighton & Hove Albion, 7 August 2022 (12).jpg",
+    "author": "Ardfern",
+    "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Brighton_%26_Hove_Albion,_7_August_2022_%2812%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Manchester_United_v_Brighton_%26_Hove_Albion%2C_7_August_2022_%2812%29.jpg",
+    "bytes": 3042304,
+    "sha256": "0a0a536ae0a5b0e7c149da811ba07dd36d1ba1c9f9f03dbfb3ea6b7db57b0808"
+  },
+  "archive/fa99.jpg": {
+    "name": "1999 FA Cup Final Manchester United celebrate.jpg",
+    "author": "Michael Cairns",
+    "page": "https://commons.wikimedia.org/wiki/File:1999_FA_Cup_Final_Manchester_United_celebrate.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/1999_FA_Cup_Final_Manchester_United_celebrate.jpg",
+    "bytes": 13888006,
+    "sha256": "6c529a6d4580b94d1f6101313727cec1b660d99468350a0a7778897fa9aa3ab8"
+  },
+  "archive/fergie.jpg": {
+    "name": "Alex Ferguson 02.jpg",
+    "author": "photo with zoom · Alex Ferguson.jpg / Alex Ferguson 02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alex_Ferguson_02.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Alex_Ferguson_02.jpg",
+    "bytes": 786118,
+    "sha256": "de42f4314d6eda9637977de93e24f954a9bd00b02a24e92c6efc8ad78c6cf616"
+  },
+  "archive/giggsy.jpg": {
+    "name": "Ryan Giggs 2015 (cropped).jpg",
+    "author": "Дмитрий Голубович",
+    "page": "https://commons.wikimedia.org/wiki/File:Ryan_Giggs_2015_%28cropped%29.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Ryan_Giggs_2015_%28cropped%29.jpg",
+    "bytes": 103974,
+    "sha256": "77ae3b499893cf52acb1a655d8765558f8e3453ef42776073c62e5ab3940bbff"
+  },
+  "archive/gill.jpg": {
+    "name": "David Gill (ManUtd).jpg",
+    "author": "Austin Osuide",
+    "page": "https://commons.wikimedia.org/wiki/File:David_Gill_%28ManUtd%29.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/David_Gill_%28ManUtd%29.jpg",
+    "bytes": 655334,
+    "sha256": "3e024287b7f46da280957c50518d0efe85e2ef2d9ca46351e30a6eeaaa8c9e83"
+  },
+  "archive/home26.jpg": {
+    "name": "Old Trafford 2025-2026 Season by LOVE1TICKET.jpg",
+    "author": "Love1ticket",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Trafford_2025-2026_Season_by_LOVE1TICKET.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Old_Trafford_2025-2026_Season_by_LOVE1TICKET.jpg",
+    "bytes": 391094,
+    "sha256": "fc9fc87683cef0ffe084e50f2a97e65cb9762e5afeac647f9eecde7a635a28ab"
+  },
+  "archive/match08.jpg": {
+    "name": "Man utd (1) v CHELSEA (1) - C L Final Moscow.jpg",
+    "author": "Mark Freeman",
+    "page": "https://commons.wikimedia.org/wiki/File:Man_utd_%281%29_v_CHELSEA_%281%29_-_C_L_Final_Moscow.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Man_utd_%281%29_v_CHELSEA_%281%29_-_C_L_Final_Moscow.jpg",
+    "bytes": 363579,
+    "sha256": "300c9e3ed893a84f8bf2effd4fb05b6874371db8df73bb80ca79f18d9a1333ee"
+  },
+  "archive/memorial.jpg": {
+    "name": "Munich Memorial Plaque.jpg",
+    "author": "PeeJay2K3",
+    "page": "https://commons.wikimedia.org/wiki/File:Munich_Memorial_Plaque.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Munich_Memorial_Plaque.jpg",
+    "bytes": 1348960,
+    "sha256": "8c14cad3772be8ab703e1547155d872f720b10ed3c0545408eee84b8ba8c7971"
+  },
+  "archive/mosaic.jpg": {
+    "name": "For Sir Matt mosaic.jpg",
+    "author": "dylanchubb",
+    "page": "https://commons.wikimedia.org/wiki/File:For_Sir_Matt_mosaic.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/For_Sir_Matt_mosaic.jpg",
+    "bytes": 1101057,
+    "sha256": "70d3e5893ab02ab4727c3d22aa87578625c6d715e57e1e5f033419cd34c025da"
+  },
+  "archive/moyes.jpg": {
+    "name": "David Moyes MUFC 2013.jpg",
+    "author": "Jon Candy from Cardiff, Wales",
+    "page": "https://commons.wikimedia.org/wiki/File:David_Moyes_MUFC_2013.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/David_Moyes_MUFC_2013.jpg",
+    "bytes": 988208,
+    "sha256": "48e6e6408ff4b697c801851192b72bb3bd67913442c9b915b643bf383a4f08aa"
+  },
+  "archive/news.ogv": {
+    "name": "1958-02-10 Britain Mourns. Soccer Champs Die In Plane Crash - small unedited.ogv",
+    "author": "Universal Studios",
+    "page": "https://commons.wikimedia.org/wiki/File:1958-02-10_Britain_Mourns._Soccer_Champs_Die_In_Plane_Crash_-_small_unedited.ogv",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:1958-02-10_Britain_Mourns._Soccer_Champs_Die_In_Plane_Crash_-_small_unedited.ogv#Licensing",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/1958-02-10_Britain_Mourns._Soccer_Champs_Die_In_Plane_Crash_-_small_unedited.ogv",
+    "bytes": 12527626,
+    "sha256": "b27ce62faa82561dc5b215dae6a1bb7c487f95e82f121eb9269769d4be4b7d60"
+  },
+  "archive/night08.jpg": {
+    "name": "2008 0521 Moscow 41.jpg",
+    "author": "peatc",
+    "page": "https://commons.wikimedia.org/wiki/File:2008_0521_Moscow_41.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/2008_0521_Moscow_41.jpg",
+    "bytes": 1922314,
+    "sha256": "2cf497bdb8435b7b138e37b1e15a1ff53624c92c92c44475fce6fec5d0ed7480"
+  },
+  "archive/ole21.jpg": {
+    "name": "Ole Gunnar Solksjaer 2021.jpg",
+    "author": "Ardfern",
+    "page": "https://commons.wikimedia.org/wiki/File:Ole_Gunnar_Solksjaer_2021.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Ole_Gunnar_Solksjaer_2021.jpg",
+    "bytes": 252967,
+    "sha256": "486a7e4696a3684a88742e33e2b0e1ca225764e9ca793c6a9ae87154261779bf"
+  },
+  "archive/palace.jpg": {
+    "name": "Selhurst Park Stadium.jpg",
+    "author": "cpfc86@ntlworld.com",
+    "page": "https://commons.wikimedia.org/wiki/File:Selhurst_Park_Stadium.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Selhurst_Park_Stadium.jpg",
+    "bytes": 4770697,
+    "sha256": "4c1bfd33b939e828716b83d3e04e551d5166fca650ad7660ad37ca18e5c7dcfc"
+  },
+  "archive/palace2.jpg": {
+    "name": "Selhurst Park Holmesdale Stand.jpg",
+    "author": "Rockybiggs",
+    "page": "https://commons.wikimedia.org/wiki/File:Selhurst_Park_Holmesdale_Stand.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Selhurst_Park_Holmesdale_Stand.jpg",
+    "bytes": 3333018,
+    "sha256": "797f4a469739aabc1d07cb75a59438aa94389d910aca690bb4befc7f42ef5388"
+  },
+  "archive/palmer.jpg": {
+    "name": "Cole Palmer 20042025 (2).jpg",
+    "author": "Timmy96",
+    "page": "https://commons.wikimedia.org/wiki/File:Cole_Palmer_20042025_%282%29.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Cole_Palmer_20042025_%282%29.jpg",
+    "bytes": 272362,
+    "sha256": "722b24c6dca3f8154ec9d9fad00908614afb00a62a6eb1610a585fd47c562d49"
+  },
+  "archive/palmer2.jpg": {
+    "name": "Cole Palmer (Chelsea) vs Leicester City, 9th March 2025 (cropped).jpg",
+    "author": "Crusadaer",
+    "page": "https://commons.wikimedia.org/wiki/File:Cole_Palmer_%28Chelsea%29_vs_Leicester_City,_9th_March_2025_%28cropped%29.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Cole_Palmer_%28Chelsea%29_vs_Leicester_City%2C_9th_March_2025_%28cropped%29.jpg",
+    "bytes": 231560,
+    "sha256": "68aa847eb880a5391ba65a96d43f860a958640eef41273004708b47274c9ccf5"
+  },
+  "archive/pens08.jpg": {
+    "name": "2008 Champions League final penalties preparation.jpg",
+    "author": "Free-ers",
+    "page": "https://commons.wikimedia.org/wiki/File:2008_Champions_League_final_penalties_preparation.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/2008_Champions_League_final_penalties_preparation.jpg",
+    "bytes": 391696,
+    "sha256": "992fdf1874ed930e57f9f4a2f5fbbfe8db9f5b2ec7eaa1f3dc0990f4d3861208"
+  },
+  "archive/pl99.jpg": {
+    "name": "1998-99 Premier League title celebrations.jpg",
+    "author": "Seán Murray",
+    "page": "https://commons.wikimedia.org/wiki/File:1998-99_Premier_League_title_celebrations.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/1998-99_Premier_League_title_celebrations.jpg",
+    "bytes": 1540727,
+    "sha256": "62036b428baf18bf0ebd835a10fd1ab47bb637b577df06a1b6e9cd63ed914888"
+  },
+  "archive/poch2.jpg": {
+    "name": "Mauricio Pochettino Australia v USA 19 June 2026-265.jpg",
+    "author": "Bryan Berlin",
+    "page": "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-265.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Mauricio_Pochettino_Australia_v_USA_19_June_2026-265.jpg",
+    "bytes": 2338915,
+    "sha256": "4bbc0014629f9bb2fe6312689021621cf95911b9987681512fb61f8e9b9af172"
+  },
+  "archive/ruben.png": {
+    "name": "RubenAmorim4.png",
+    "author": "Agência Lusa",
+    "page": "https://commons.wikimedia.org/wiki/File:RubenAmorim4.png",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/RubenAmorim4.png",
+    "bytes": 405696,
+    "sha256": "3d4b0cf531dbba113e31efb39f64b6d5cf87178ea6ae88c58fce966fd82fc01a"
+  },
+  "archive/scissors.jpg": {
+    "name": "Scissors and comb placed on a wooden surface in a grooming area in a salon during the day.jpg",
+    "author": "Shixart1985",
+    "page": "https://commons.wikimedia.org/wiki/File:Scissors_and_comb_placed_on_a_wooden_surface_in_a_grooming_area_in_a_salon_during_the_day.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Scissors_and_comb_placed_on_a_wooden_surface_in_a_grooming_area_in_a_salon_during_the_day.jpg",
+    "bytes": 16124588,
+    "sha256": "731f88fb83246b3982ee638f49765307655bf60ec9104d84d25e42007e0e27d1"
+  },
+  "archive/shave.webm": {
+    "name": "CUT & SHAVE • Penang's Vintage Barbershop • George Town • MALAYSIA.webm",
+    "author": "Oxlaey",
+    "page": "https://commons.wikimedia.org/wiki/File:CUT_%26_SHAVE_%E2%80%A2_Penang%27s_Vintage_Barbershop_%E2%80%A2_George_Town_%E2%80%A2_MALAYSIA.webm",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/CUT_%26_SHAVE_%E2%80%A2_Penang%27s_Vintage_Barbershop_%E2%80%A2_George_Town_%E2%80%A2_MALAYSIA.webm",
+    "bytes": 38194916,
+    "sha256": "e796bf69414f581ed3f266ccb63f29f9c177ada448a979c2a679db83fc8ce805"
+  },
+  "archive/snip.mp3": {
+    "name": "Scissors / cutting / hair cutting",
+    "author": "Breviceps",
+    "page": "https://freesound.org/people/Breviceps/sounds/445965/",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://cdn.freesound.org/previews/445/445965_9159316-hq.mp3",
+    "bytes": 69545,
+    "sha256": "11fc76630617435febc1b1dd818194c073a88e83ad8604a4d64fb66b0e7fd681"
+  },
+  "archive/stadium.jpg": {
+    "name": "Manchester United Old Trafford.jpg",
+    "author": "Arne Müseler / arne-mueseler.com",
+    "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_Old_Trafford.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.de",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Manchester_United_Old_Trafford.jpg",
+    "bytes": 16392692,
+    "sha256": "f66db460c7145fd45e4dd6ebc5abf48aa150cb75c5015f4011c66a71c66c5ef7"
+  },
+  "archive/stand.jpg": {
+    "name": "Sir Alex Ferguson stand, Old Trafford.jpg",
+    "author": "HonorTheKing",
+    "page": "https://commons.wikimedia.org/wiki/File:Sir_Alex_Ferguson_stand,_Old_Trafford.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Sir_Alex_Ferguson_stand%2C_Old_Trafford.jpg",
+    "bytes": 3713886,
+    "sha256": "610068e8aec3a18cebea764934227122202a2535ee29abcad65281ff54f9117a"
+  },
+  "archive/street11.jpg": {
+    "name": "Man utd 2011 parade deansgate roof.jpg",
+    "author": "Pew Pew Pew! Lasers!",
+    "page": "https://commons.wikimedia.org/wiki/File:Man_utd_2011_parade_deansgate_roof.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Man_utd_2011_parade_deansgate_roof.jpg",
+    "bytes": 1269740,
+    "sha256": "0a91cbf465c6fd7c4672eaf0c217b03d420669b2220b7d3b575f29058c28dd86"
+  },
+  "archive/team60.jpg": {
+    "name": "Manchester United FC 1960.jpg",
+    "author": "Eskil Malmberg · Rekord-Magasinet 18/1960",
+    "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_FC_1960.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Manchester_United_FC_1960.jpg",
+    "bytes": 2588289,
+    "sha256": "efc6d940e28f39a14e57f45f8e987f533699dce7a583f2cb9fbf2a30b71b4afb"
+  },
+  "archive/trafford.jpg": {
+    "name": "Old Trafford december 2023.jpg",
+    "author": "Joris van Rooden",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Trafford_december_2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Old_Trafford_december_2023.jpg",
+    "bytes": 3741528,
+    "sha256": "9cb80df32108a4884d978214438edb17fed1d676df6dcd23f0a415e8aa81d8d3"
+  },
+  "archive/training.webm": {
+    "name": "Manchester United Practice Session at Red Bull Arena.webm",
+    "author": "cbetancourt",
+    "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_Practice_Session_at_Red_Bull_Arena.webm",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Manchester_United_Practice_Session_at_Red_Bull_Arena.webm",
+    "bytes": 32630165,
+    "sha256": "303c56bef3e2665d10062afea08c3efb1e73dc2ca25e9d596225aa1b577d2641"
+  },
+  "archive/tram.webm": {
+    "name": "Metrolink Second City Crossing tram front view, St Peter's Square to Exchange Square.webm",
+    "author": "G-13114",
+    "page": "https://commons.wikimedia.org/wiki/File:Metrolink_Second_City_Crossing_tram_front_view,_St_Peter%27s_Square_to_Exchange_Square.webm",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Metrolink_Second_City_Crossing_tram_front_view%2C_St_Peter%27s_Square_to_Exchange_Square.webm",
+    "bytes": 115170764,
+    "sha256": "e26e71975f025fa8c1d10b3354b1c9a083d171bc4ad5be2a5484df33b85f4326"
+  },
+  "archive/treble.jpg": {
+    "name": "Manchester United Treble celebration.jpg",
+    "author": "Seán Murray",
+    "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_Treble_celebration.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Manchester_United_Treble_celebration.jpg",
+    "bytes": 1234253,
+    "sha256": "b23f023379c25f9bcad454696843b836d72294aa8b44e9c0f6aa1cd6f2ecb25a"
+  },
+  "archive/trinity.jpg": {
+    "name": "The United Trinity, George Best, Denis Law and Bobby Charlton.jpg",
+    "author": "apasciuto",
+    "page": "https://commons.wikimedia.org/wiki/File:The_United_Trinity,_George_Best,_Denis_Law_and_Bobby_Charlton.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/The_United_Trinity%2C_George_Best%2C_Denis_Law_and_Bobby_Charlton.jpg",
+    "bytes": 658959,
+    "sha256": "b9f7cf5858731ec64b5eac99fa7b58d3ef001fd08efd646749ac33aee3cfbd79"
+  },
+  "archive/united18.jpg": {
+    "name": "Manchester United v Watford, 13 May 2018 (26).jpg",
+    "author": "Ardfern",
+    "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Watford,_13_May_2018_%2826%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Manchester_United_v_Watford%2C_13_May_2018_%2826%29.jpg",
+    "bytes": 649843,
+    "sha256": "3140672b7bb171a17dc811a2259be796f50e4b84b6c96597847bd78c7962de03"
+  },
+  "archive/vangaal.jpg": {
+    "name": "Louis van Gaal 2014.jpg",
+    "author": "Congres in Beeld from Eindhoven, The Netherlands",
+    "page": "https://commons.wikimedia.org/wiki/File:Louis_van_Gaal_2014.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Louis_van_Gaal_2014.jpg",
+    "bytes": 88828,
+    "sha256": "2292304de4dbb0c4bbb48710342ba7b68fc3a456bb3c1d3c948b4ab8fd5919a1"
+  },
+  "archive/villa.webm": {
+    "name": "Alejandro Garnacho e Rasmus Højlund marcam gols contra o Aston Villa.webm",
+    "author": "Locked Down Spectator",
+    "page": "https://commons.wikimedia.org/wiki/File:Alejandro_Garnacho_e_Rasmus_H%C3%B8jlund_marcam_gols_contra_o_Aston_Villa.webm",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Alejandro_Garnacho_e_Rasmus_H%C3%B8jlund_marcam_gols_contra_o_Aston_Villa.webm",
+    "bytes": 107554703,
+    "sha256": "e028ec961cfb30cd9000269f6b49499f7bd5c23131cbe9da11b6926e03353d11"
+  },
+  "archive/wembley.jpg": {
+    "name": "Wembley Stadium closeup.jpg",
+    "author": "Billy Hicks",
+    "page": "https://commons.wikimedia.org/wiki/File:Wembley_Stadium_closeup.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Wembley_Stadium_closeup.jpg",
+    "bytes": 2259182,
+    "sha256": "ea3502a8d866b3928d2625ea30c486f7431edb90110bd8baa5ea256e98138646"
+  },
+  "archive/west.jpg": {
+    "name": "The London Stadium (53412905228).jpg",
+    "author": "Bex Walton",
+    "page": "https://commons.wikimedia.org/wiki/File:The_London_Stadium_%2853412905228%29.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_London_Stadium_%2853412905228%29.jpg",
+    "bytes": 8112793,
+    "sha256": "63e2f8b8f97ce9eb1aad08536ce6872c670d902f78556109d8e15cb2633762d3"
+  },
+  "archive/west2.jpg": {
+    "name": "West Ham United signage London Stadium.jpg",
+    "author": "Matt Brown",
+    "page": "https://commons.wikimedia.org/wiki/File:West_Ham_United_signage_London_Stadium.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/West_Ham_United_signage_London_Stadium.jpg",
+    "bytes": 4422477,
+    "sha256": "cc545403331a083486e26509503b5a4025decd28a613bb658017e9e7a1580180"
+  },
+  "archive/young.jpg": {
+    "name": "Alex Ferguson mars 1992.JPG",
+    "author": "Øyvind Vik",
+    "page": "https://commons.wikimedia.org/wiki/File:Alex_Ferguson_mars_1992.JPG",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Alex_Ferguson_mars_1992.JPG#Licensing",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Alex_Ferguson_mars_1992.JPG",
+    "bytes": 14571,
+    "sha256": "19288abae0bd83f26f0554339d96385a707c1d59c593d2616d591aa5f46f2157"
+  },
+  "general.sf2": {
+    "name": "GeneralUser GS",
+    "author": "S. Christian Collins",
+    "page": "https://github.com/mrbumpy409/GeneralUser-GS",
+    "license": "GeneralUser GS License",
+    "license_url": "https://github.com/mrbumpy409/GeneralUser-GS/blob/main/documentation/LICENSE.txt",
+    "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/298b552d2e9d1307e03e5c5c99d2c046aaed9ec3",
+    "bytes": 32319396,
+    "sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe"
+  }
+}
